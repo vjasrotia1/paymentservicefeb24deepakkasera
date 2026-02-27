@@ -1,0 +1,31 @@
+{
+  "name": "paymentservicefeb24deepakkasera",
+  "version": "1.0.0",
+  "description": "Stripe payment gateway",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --testPathPatterns=tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vjasrotia1/paymentservicefeb24deepakkasera.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vjasrotia1/paymentservicefeb24deepakkasera/issues"
+  },
+  "homepage": "https://github.com/vjasrotia1/paymentservicefeb24deepakkasera#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "stripe": "^20.4.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
+  }
+}
